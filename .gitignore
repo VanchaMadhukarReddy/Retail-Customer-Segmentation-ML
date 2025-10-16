@@ -1,0 +1,23 @@
+# Ignore system and IDE files
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.bak
+*.swp
+
+# Ignore environment folders
+.env
+.conda/
+__pycache__/
+node_modules/
+
+# Ignore unnecessary folders and files
+Application Data/
+AppData/
+Cookies/
+Recent/
+My Documents/
+Downloads/
+OneDrive/
+.ipynb_checkpoints/
